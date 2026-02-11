@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1 { font-size: 2.5em; margin-top: 40px; }
+p { font-size: 1.2em; line-height: 1.8; }
+
+button {
+    background: white;
+    color: #ff4d6d;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.gallery img {
+    width: 90%;
+    max-width: 300px;
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+footer { margin-top: 40px; }
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0); opacity: 1;}
+    100% {transform: translateY(-800px); opacity: 0;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎀 PAGE 1 -->
+<div id="page1" class="page" style="display:block;">
+    <h1>Will You Be My Valentine? 💖</h1>
+    <p>You make my world brighter every single day...</p>
+    <button onclick="goToPage2()">YES 💘</button>
+</div>
+
+<!-- 💌 PAGE 2 -->
+<div id="page2" class="page">
+    <h1>Hyyy wifeyyy🥀🙈🎀💍🔐</h1>
+    <p>
+       
+
+Ik it’s Valentine’s Day jaan and ik ur already my gf/wifeyyy. But I also want to ask u out again because I love u moreee and moreee and moreeee each day humaaa wifeyyy🥀🙈🎀💍🔐…….Will u be my Valentines jaan????…….and ik ke Aapke birthday bhi aaweh lah hai and ur turning 18 jaan and stepping into ur adulthood humaaa wifeyyy🥀🙈🎀💍🔐…….and I just want to take this Valentine’s Day out just appreciate u mommyyy🫦🫵🏻💋❤️‍🩹………I want to say that im really really thankful to have u in my life……ur such a amazing person jaan……u care for me when I was sick , u supported me when I got dropped from the U19 team jaan , u motivated me when I was feeling low babyyy , u were right beside me whenever I needed u the most and whenever I was about to give up babyyy u were with me jaan through every of my tough and difficult times babyyyy…….so jaan THANK U SOOO SOOO SOOOOO SOOOO SOOOOOO SOOOOO MUCHHHH HUMAAA WIFEYYYY🥀🙈🎀💍🔐…..I REALLY REALLY APPRECIATE EVERYTHING U DO FOR ME HUMAAA AURATTT🥀🙈🎀💍🔐…………and im never ever leaving u jaan , im always and always with u humaaa wifeyy🥀🙈🎀💍🔐…….and im onlyyy and onlyyy and onlyyy and onlyyyyy and onlyyyy urzzzz humaaa wifeyyyy🥀🙈🎀💍🔐…….AND UR MINEEE AND ONLYYY AND ONLYYYY AND ONLYYYY MINEEEEE HUMAAA WIFEYYY🥀🙈🎀💍🔐………youll always be my number 1 girl and and I’ll never fall in love with anyone else babyyyy……youll always be my number 1 girl jaan…….and Haa im over protective and over possessive jaan 💋🫶🏻……that’s because I love u alotttt and never wanna lose u humaaa wifeyyy🥀🙈🎀💍🔐………and I want our relationship to end in a marriage and we grow old together jaan…….and have children jaan and I want all my brothers to call u bhabhi Jii 🥹 jaan. So once again jaan THANK U SOOOO SOOOO SOOO MUCHHH FOR EVERYTHING YOU’VE DONE FOR ME HUMAAA WIFEYY🥀🙈🎀💍🔐………I REALLY REALLY APPRECIATE IT HUMAA LADKAN KE MOMMYYY💋🫵🏻🫦🫶🏻……..I LOVE U SOOOO SOOOOO SOOOOO SOOOO SOOOO SOOOO SOOOO SOOOO SOOOO SOOOO SOOOOO SOOOOO SOOOOO SOOOOO SOOOO SOOOO SOOOO SOOOOO SOOOOO MUCHHHH HUMAAAA WIFEYYY🥀🙈🎀💍🔐
+    </p>
+
+    <button onclick="goToPage3()">See Our Memories 📸</button>
+</div>
+
+<!-- 📸 PAGE 3 -->
+<div id="page3" class="page">
+    <h1>Our Beautiful Memories 💞</h1>
+    <div class="gallery">
+        <img src="photo1.jpg">
+        <img src="photo2.jpg">
+        <img src="photo3.jpg">
+        <img src="photo4.jpg">
+        <img src="photo5.jpg">
+        <img src="photo6.jpg">
+        <img src="photo7.jpg">
+        <img src="photo8.jpg">
+        <img src="photo9.jpg">
+        <img src="photo10.jpg">
+        <img src="photo11.jpg">
+        <img src="photo12.jpg">
+        <img src="photo13.jpg">
+        <img src="photo14.jpg">
+    </div>
+    <footer>I love you forever ❤️</footer>
+</div>
+
+<!-- 🎵 SONG -->
+<audio id="loveSong" src="song.mp3" loop></audio>
+
+<script>
+function goToPage2() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("page2").style.display = "block";
+    document.getElementById("loveSong").play(); // song starts after she clicks YES
+}
+
+function goToPage3() {
+    document.getElementById("page2").style.display = "none";
+    document.getElementById("page3").style.display = "block";
+}
+
+// floating hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+</body>
+</html>
